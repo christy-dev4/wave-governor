@@ -1,0 +1,16 @@
+[alias]
+t = "test"
+tc = "test -- --include-ignored"
+c = "clippy --all-targets -- -D warnings"
+f = "fmt --all"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
+
+[profile.dev]
+opt-level = 0
+debug = true
